@@ -1,0 +1,216 @@
+[
+  {
+    "id": "BOL-2026-1042",
+    "createdAt": "2026-11-26T14:42:43.491Z",
+    "language": "te",
+    "category": "water_supply",
+    "categoryLabel": "మంచినీటి సరఫరా (Water Supply)",
+    "department": "గ్రామీణ నీటి సరఫరా విభాగం (Rural Water Supply - RWS)",
+    "departmentCode": "RWS",
+    "departmentHelpline": "1800-425-1899",
+    "priority": "Critical / High Priority",
+    "description": "గత మూడు రోజులుగా మా వీధిలో బోరు పంపు పని చేయడం లేదు. తాగునీటికి గ్రామస్తులు చాలా ఇబ్బంది పడుతున్నారు.",
+    "rawTranscript": "గత మూడు రోజులుగా మా వీధిలో బోరు పంపు పని చేయడం లేదు తాగునీటికి చాలా ఇబ్బంది అవుతుంది రామాలయం దగ్గర",
+    "location": "రామాలయం వీధి, మోత్కూరు గ్రామం, యాదాద్రి",
+    "duration": "3 రోజులుగా",
+    "urgency": "high",
+    "citizenName": "రామయ్య (Ramayya)",
+    "citizenPhone": "98480*****5",
+    "status": "In Progress",
+    "assignedEngineer": "సహాయ ఇంజనీర్ సురేష్ (AE Suresh)",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-11-26T14:42:43.492Z",
+        "note": "సమర్పించబడింది (Recorded via Telugu voice input)"
+      },
+      {
+        "status": "Under Review",
+        "timestamp": "2026-11-27T14:42:43.492Z",
+        "note": "పంచాయతీ కార్యదర్శి పరిశీలించారు (Verified by Panchayat Secretary)"
+      },
+      {
+        "status": "In Progress",
+        "timestamp": "2026-11-28T14:42:43.492Z",
+        "note": "మోటారు మరమ్మతుకు మెకానిక్ ను నియమించారు (Mechanic assigned for motor repair)"
+      }
+    ],
+    "verifiedByOfficial": "సహాయ ఇంజనీర్ (AE, RWS)",
+    "isOfflineDraft": false
+  },
+  {
+    "id": "BOL-2026-1089",
+    "createdAt": "2026-11-24T14:42:43.492Z",
+    "language": "te",
+    "category": "road_damage",
+    "categoryLabel": "రోడ్ల మరమ్మతులు (Road Damage)",
+    "department": "రోడ్లు భవనాల శాఖ (Roads & Buildings Dept - R&B)",
+    "departmentCode": "R_AND_B",
+    "departmentHelpline": "040-23450000",
+    "priority": "Medium",
+    "description": "పాఠశాల ముందు ప్రధాన రహదారిపై పెద్ద గుంతలు పడ్డాయి. వర్షం నీరు నిలిచి పిల్లలు సైకిళ్లపై నుంచి పడిపోతున్నారు.",
+    "rawTranscript": "జిల్లా పరిషత్ హైస్కూల్ ముందు రోడ్డు చాలా దెబ్బతింది పెద్ద గుంతలు ఉన్నాయి వారం రోజులుగా",
+    "location": "జడ్పీ హైస్కూల్ ఎదురుగా, కొత్తగూడెం",
+    "duration": "వారం రోజులుగా",
+    "urgency": "medium",
+    "citizenName": "లక్ష్మి (Lakshmi)",
+    "citizenPhone": "99590*****2",
+    "status": "Under Review",
+    "assignedEngineer": "ఆర్ అండ్ బి సెక్షన్ ఆఫీసర్ (Section Officer)",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-11-24T14:42:43.492Z",
+        "note": "ధ్వని ద్వారా నమోదు చేయబడింది (Submitted via voice)"
+      },
+      {
+        "status": "Under Review",
+        "timestamp": "2026-11-25T14:42:43.492Z",
+        "note": "రోడ్లు భవనాల శాఖకు నివేదించబడింది (Forwarded to R&B Dept)"
+      }
+    ],
+    "verifiedByOfficial": "ఆర్ అండ్ బి ఇంజనీర్",
+    "isOfflineDraft": false
+  },
+  {
+    "id": "BOL-2026-1120",
+    "createdAt": "2026-11-22T14:42:43.492Z",
+    "language": "hi",
+    "category": "street_lighting",
+    "categoryLabel": "स्ट्रीट लाइट (Street Lighting)",
+    "department": "గ్రామ పంచాయతీ వీధి దీపాల విభాగం (Street Light Cell)",
+    "departmentCode": "LIGHTING",
+    "departmentHelpline": "1100",
+    "priority": "Medium",
+    "description": "मुख्य बाजार वाली गली में दो खंभों की बत्तियां जल नहीं रही हैं। शाम होते ही अंधेरा छा जाता है जिससे महिलाओं और बुजुर्गों को परेशानी होती है।",
+    "rawTranscript": "बाजार वाली गली में स्ट्रीट लाइट खराब है दो हफ्ते से अंधेरा रहता है",
+    "location": "मेन मार्केट, वार्ड नंबर 4",
+    "duration": "2 हफ्ते",
+    "urgency": "medium",
+    "citizenName": "रमेश कुमार (Ramesh Kumar)",
+    "citizenPhone": "94400*****8",
+    "status": "Resolved",
+    "assignedEngineer": "इलेक्ट्रीशियन विजय",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-11-22T14:42:43.492Z",
+        "note": "शिकायत दर्ज हुई (Voice complaint recorded)"
+      },
+      {
+        "status": "Under Review",
+        "timestamp": "2026-11-23T14:42:43.492Z",
+        "note": "विद्युत विभाग को प्रेषित (Notified Electrical dept)"
+      },
+      {
+        "status": "In Progress",
+        "timestamp": "2026-11-25T14:42:43.492Z",
+        "note": "नए एलईडी बल्ब लगाने का काम शुरू"
+      },
+      {
+        "status": "Resolved",
+        "timestamp": "2026-11-27T14:42:43.492Z",
+        "note": "दोनों स्ट्रीट लाइटें ठीक कर दी गई हैं (LED fixtures replaced and tested)"
+      }
+    ],
+    "verifiedByOfficial": "लाइनमैन, विद्युत विभाग",
+    "isOfflineDraft": false
+  },
+  {
+    "id": "BOL-2026-1155",
+    "createdAt": "2026-11-28T14:42:43.492Z",
+    "language": "te",
+    "category": "electricity",
+    "categoryLabel": "విద్యుత్ సమస్యలు (Electricity)",
+    "department": "డిస్కమ్ విద్యుత్ పంపిణీ సంస్థ (APEPDCL / TSSPDCL)",
+    "departmentCode": "DISCOM",
+    "departmentHelpline": "1912",
+    "priority": "Critical / High Priority",
+    "description": "మా వ్యవసాయ బావుల దగ్గర ట్రాన్స్‌ఫార్మర్ నుంచి నిప్పురవ్వలు వస్తున్నాయి. విద్యుత్ సరఫరా అకస్మాత్తుగా నిలిచిపోయింది.",
+    "rawTranscript": "పొలాల వద్ద ట్రాన్స్‌ఫార్మర్ స్పార్క్ అవుతోంది కరెంట్ పోయింది నిన్న సాయంత్రం నుంచి",
+    "location": "రైతు వేదిక పక్కన, శివంపేట",
+    "duration": "నిన్న సాయంత్రం నుండి",
+    "urgency": "high",
+    "citizenName": "మల్లయ్య (Mallayya)",
+    "citizenPhone": "98660*****1",
+    "status": "In Progress",
+    "assignedEngineer": "లైన్‌మెన్ బృందం (Lineman Team 4)",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-11-28T14:42:43.492Z",
+        "note": "అత్యవసర విభాగంలో నమోదు (High priority alert)"
+      },
+      {
+        "status": "In Progress",
+        "timestamp": "2026-11-29T02:42:43.492Z",
+        "note": "లైన్‌మెన్ బృందం సంఘటన స్థలానికి చేరుకుంది (Lineman team dispatched)"
+      }
+    ],
+    "verifiedByOfficial": "TSSPDCL ఆపరేషన్స్",
+    "isOfflineDraft": false
+  },
+  {
+    "id": "BOL-2026-1184",
+    "createdAt": "2026-11-27T14:42:43.492Z",
+    "language": "en",
+    "category": "drainage_sanitation",
+    "categoryLabel": "Drainage & Sanitation (డ్రైనేజీ మరియు పారిశుధ్యం)",
+    "department": "మురుగునీరు & డ్రైనేజీ నిర్వహణ విభాగం (Drainage Cell)",
+    "departmentCode": "DRAINAGE",
+    "departmentHelpline": "1100",
+    "priority": "Critical / High Priority",
+    "description": "Open drain is blocked and overflowing onto the pedestrian pathway. Mosquito menace has increased drastically near the Anganwadi center.",
+    "rawTranscript": "Drainage overflow near the Anganwadi centre in ward 6 since past four days",
+    "location": "Near Anganwadi Center, Ward 6",
+    "duration": "4 days",
+    "urgency": "high",
+    "citizenName": "Anitha Rao",
+    "citizenPhone": "97010*****4",
+    "status": "Under Review",
+    "assignedEngineer": "Sanitary Inspector Rajesh",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-11-27T14:42:43.492Z",
+        "note": "Complaint logged via voice input"
+      },
+      {
+        "status": "Under Review",
+        "timestamp": "2026-11-28T14:42:43.492Z",
+        "note": "Sanitary inspector assigned"
+      }
+    ],
+    "verifiedByOfficial": "Sanitary Inspector",
+    "isOfflineDraft": false
+  },
+  {
+    "id": "BOL-2026-1210",
+    "createdAt": "2026-11-29T08:42:43.492Z",
+    "language": "te",
+    "category": "waste_management",
+    "categoryLabel": "చెత్త సేకరణ (Waste Management)",
+    "department": "గ్రామ పంచాయతీ పారిశుధ్య విభాగం (Panchayat Sanitation)",
+    "departmentCode": "SANITATION",
+    "departmentHelpline": "1100",
+    "priority": "Medium",
+    "description": "వారపు సంత జరిగే మైదానంలో చెత్త కుప్పలు పేరుకుపోయాయి. దుర్వాసన వస్తోంది మరియు కుక్కల బెడద ఎక్కువైంది.",
+    "rawTranscript": "సంత మైదానం దగ్గర చెత్త కుప్పలు పేరుకుపోయాయి ఐదు రోజులుగా ఎవరూ ఎత్తడం లేదు",
+    "location": "సంత బజార్ మైదానం, చౌరస్తా",
+    "duration": "5 రోజులుగా",
+    "urgency": "medium",
+    "citizenName": "వెంకటేశ్వర్లు (Venkateshwarlu)",
+    "citizenPhone": "94900*****7",
+    "status": "Submitted",
+    "assignedEngineer": "కేటాయించబడలేదు (Not yet assigned)",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-11-29T08:42:43.492Z",
+        "note": "నమోదైంది - పరిశీలనకు సిద్ధంగా ఉంది"
+      }
+    ],
+    "verifiedByOfficial": "గ్రామ పంచాయతీ కార్యాలయం",
+    "isOfflineDraft": false
+  }
+]
